@@ -3,7 +3,18 @@ const app = Vue.createApp({
         return {
             goalsA: 'Ir a la playa',
             goalsB: 'Ir a la montaña',
+            vuelink: 'https://vuejs.org',
 
+        }
+    },
+    methods: {
+        changeGoals() {
+            const randomNumber = Math.random();
+            if (randomNumber < 0.5) {
+                return this.goalsA;
+            } else {
+                return this.goalsB;
+            }
         }
     }
 })
